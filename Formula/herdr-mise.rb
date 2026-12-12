@@ -7,14 +7,14 @@ class HerdrMise < Formula
   depends_on "herdr"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/funsaized/herdr-mise/releases/download/v0.7.0/herdr-mise-v0.7.0-aarch64-apple-darwin.tar.gz"
-    sha256 "e1af1e05d45970d986fc96a6a4b673405fb480f046ce4fb42c95972e14a28ab3"
+    url "https://github.com/funsaized/herdr-mise/releases/download/v0.8.0/herdr-mise-v0.8.0-aarch64-apple-darwin.tar.gz"
+    sha256 "6f0b9985c7efdafa4207fa914642dbfe1d1b96e1bff410be7227a0a61cb21ae1"
   elsif OS.mac?
-    url "https://github.com/funsaized/herdr-mise/releases/download/v0.7.0/herdr-mise-v0.7.0-x86_64-apple-darwin.tar.gz"
-    sha256 "fae59c996bb19e967b61c5d70ab48d32ff2770427308111c1cd11eeac429d85d"
+    url "https://github.com/funsaized/herdr-mise/releases/download/v0.8.0/herdr-mise-v0.8.0-x86_64-apple-darwin.tar.gz"
+    sha256 "7fe37a778e9d9c6d96c8a5aa4e2892664c00c4e109fd2d60ea62d57819df77a1"
   else
-    url "https://github.com/funsaized/herdr-mise/releases/download/v0.7.0/herdr-mise-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "63aaf81167e773898d86d6225120a48550ad4a0afd2f5d437623064e64a65bef"
+    url "https://github.com/funsaized/herdr-mise/releases/download/v0.8.0/herdr-mise-v0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "9e3e32ba956400de0c1263c0a190ec0c822a4a42d0ed174ae31780004039af61"
   end
 
   on_linux do
